@@ -1,0 +1,9 @@
+# Local Python environments and generated interpreter files
+**/.venv/
+**/venv/
+**/__pycache__/
+*.py[cod]
+
+# Local secrets and operating system files
+**/.streamlit/secrets.toml
+.DS_Store
