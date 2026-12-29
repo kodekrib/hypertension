@@ -40,3 +40,5 @@ The bundled Nigeria state geometry is adapted from [sdwfrost's Nigeria states Ge
 ## Dataset fields
 
 `Month`, `State`, `Region`, `Age Group`, `Sex`, `Screened`, `Elevated BP`, `Diagnosed`, `On Treatment`, `BP Controlled`, `High BMI`, `Smoking`, `Physical Inactivity`, `Diabetes`, `Follow-up within 3 Months`, and `Treatment Adherent`.
+
+# hypertension
